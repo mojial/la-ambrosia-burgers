@@ -1,41 +1,27 @@
 # La Ambrosía de Hermes
 
-A static restaurant website for **La Ambrosía de Hermes**, presenting its burger range, menu, gallery and visitor information in a single responsive landing page.
+A responsive restaurant website concept presenting **La Ambrosía de Hermes**, its featured burgers and visitor information in a single landing page.
 
 ## Features
+- Responsive navigation between the main sections.
+- Hero section introducing the restaurant.
+- About section with video content.
+- Featured burger section and image gallery.
+- Links to external ordering and reservation services.
 
-- Hero section with a background image slideshow.
-- Navigation with smooth scrolling between page sections.
-- Restaurant introduction and featured burger cards.
-- Menu with item descriptions and prices.
-- Food gallery and frequently asked questions.
-- Location, contact details and opening hours.
-- External links for reservations through TheFork and delivery through Uber Eats.
-
-## Tech stack
-
-- HTML5
-- CSS3
-- Bootstrap 5
+## Built with
+- HTML5, CSS3 and JavaScript
+- Bootstrap
+- jQuery
 - Bootstrap Icons
-- JavaScript and jQuery
-- Vegas.js for the hero slideshow
+- Vegas.js
 
 ## Run locally
-
-This is a static website; no package installation or build step is required.
+This is a static website and does not require a build step.
 
 1. Clone this repository.
-2. Start a local static server from the project directory:
-
-   ```bash
-   python -m http.server 8000
-   ```
-
-3. Open [http://localhost:8000](http://localhost:8000).
-
-The page uses local image, font, video and JavaScript assets stored in the repository. Google Fonts and the embedded Google Maps frame require an internet connection.
+2. Open `index.html` in a browser, or serve the project directory with a local static web server.
 
 ---
 
-[GitHub profile](https://github.com/mojial)
+Created by [mojial](https://github.com/mojial).
