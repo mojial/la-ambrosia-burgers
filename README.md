@@ -1,8 +1,18 @@
 # La Ambrosía Burgers
 
-A responsive restaurant website concept for **La Ambrosía de Hermes**, built with HTML, CSS, JavaScript and Bootstrap.
+A completed front-end website project created for **La Ambrosía de Hermes**, a restaurant concept based in Havana.
 
-The page brings together restaurant information, menu and promotional sections, contact details, opening hours and location information in a single website.
+The project focused on presenting the restaurant's identity and offer through a responsive website, including menu and promotional sections, location and contact information, and visual storytelling.
+
+> **Project status:** Completed. The restaurant later closed in Havana, so this repository is preserved as a finished portfolio project and does not represent an active business.
+
+## What I worked on
+
+- Building the page structure with semantic HTML.
+- Styling and responsive layout with CSS and Bootstrap.
+- Adding front-end interactions with JavaScript and jQuery.
+- Integrating a visual hero presentation with Vegas.js.
+- Organising the website's image, font, video and stylesheet assets.
 
 ## Tech stack
 
@@ -11,26 +21,29 @@ The page brings together restaurant information, menu and promotional sections, 
 - JavaScript
 - Bootstrap
 - jQuery
+- Vegas.js
 - Bootstrap Icons
-- Vegas.js for background/hero presentation
 
 ## Run locally
 
-This is a static website; no package installation or build process is required.
+No build step is required.
 
 1. Clone the repository.
-2. Open `index.html` in a browser, or serve the project with a local static HTTP server.
+2. Open the project folder.
+3. Open `index.html` in a browser, or serve the folder with a local static HTTP server.
 
 ## Project structure
 
-- `index.html` — page content and layout.
-- `css/` — Bootstrap and project styles.
+- `index.html` — main website page.
+- `css/` — Bootstrap, icon and project stylesheets.
 - `js/` — interaction scripts and front-end libraries.
-- `images/`, `fonts/`, `videos/` — visual assets.
+- `images/` — logos, menu imagery and visual assets.
+- `fonts/` — icon fonts.
+- `videos/` — video assets.
 
 ## Notes
 
-This repository includes third-party front-end libraries and a pre-existing website template customized for the restaurant concept.
+This is a historical portfolio project. Restaurant details and third-party assets are retained as part of the original project snapshot; they should not be used as current business information.
 
 ---
 
