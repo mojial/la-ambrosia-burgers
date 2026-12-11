@@ -1,37 +1,41 @@
-# La Ambrosía Burgers
+# La Ambrosía de Hermes
 
-A responsive restaurant website concept for **La Ambrosía de Hermes**, built with HTML, CSS, JavaScript and Bootstrap.
+A static restaurant website for **La Ambrosía de Hermes**, presenting its burger range, menu, gallery and visitor information in a single responsive landing page.
 
-The page brings together restaurant information, menu and promotional sections, contact details, opening hours and location information in a single website.
+## Features
+
+- Hero section with a background image slideshow.
+- Navigation with smooth scrolling between page sections.
+- Restaurant introduction and featured burger cards.
+- Menu with item descriptions and prices.
+- Food gallery and frequently asked questions.
+- Location, contact details and opening hours.
+- External links for reservations through TheFork and delivery through Uber Eats.
 
 ## Tech stack
 
 - HTML5
 - CSS3
-- JavaScript
-- Bootstrap
-- jQuery
+- Bootstrap 5
 - Bootstrap Icons
-- Vegas.js for background/hero presentation
+- JavaScript and jQuery
+- Vegas.js for the hero slideshow
 
 ## Run locally
 
-This is a static website; no package installation or build process is required.
+This is a static website; no package installation or build step is required.
 
-1. Clone the repository.
-2. Open `index.html` in a browser, or serve the project with a local static HTTP server.
+1. Clone this repository.
+2. Start a local static server from the project directory:
 
-## Project structure
+   ```bash
+   python -m http.server 8000
+   ```
 
-- `index.html` — page content and layout.
-- `css/` — Bootstrap and project styles.
-- `js/` — interaction scripts and front-end libraries.
-- `images/`, `fonts/`, `videos/` — visual assets.
+3. Open [http://localhost:8000](http://localhost:8000).
 
-## Notes
-
-This repository includes third-party front-end libraries and a pre-existing website template customized for the restaurant concept.
+The page uses local image, font, video and JavaScript assets stored in the repository. Google Fonts and the embedded Google Maps frame require an internet connection.
 
 ---
 
-Developed by [mojial](https://github.com/mojial).
+[GitHub profile](https://github.com/mojial)
